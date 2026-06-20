@@ -1,0 +1,7 @@
+data/
+model/*.pth
+__pycache__/
+*.pyc
+.venv/
+Untitled-1.py
+stdufy.sql
